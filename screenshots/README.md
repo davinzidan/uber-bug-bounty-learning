@@ -21,13 +21,15 @@ For the first learning post, capture only safe screenshots:
 17. `17-devtools-elements-rider-flow.png` - DevTools Elements observation on rider flow page.
 18. `18-devtools-elements-how-it-works.png` - DevTools Elements observation on public informational section.
 19. `19-view-source-public-page.png` - Public view-source observation.
+20. `20-devtools-security-tab.png` - DevTools Security tab showing HTTPS/certificate status.
+21. `21-certificate-viewer-uber-com.png` - Public certificate viewer details for `*.uber.com`.
 
 Optional future screenshots:
 
 - Lab-only PortSwigger or Juice Shop proof of practice.
 - A redacted mock report preview.
 - A target-decision checklist with no private data.
-- DevTools Security tab showing HTTPS/certificate status.
+- Redacted screenshots for GitHub/LinkedIn/portfolio publication.
 
 Do not screenshot:
 

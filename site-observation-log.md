@@ -19,6 +19,8 @@ Date: 2026-07-01
 | `screenshots/17-devtools-elements-rider-flow.png` | DevTools Elements tab on rider flow page |
 | `screenshots/18-devtools-elements-how-it-works.png` | DevTools Elements tab on public informational section |
 | `screenshots/19-view-source-public-page.png` | Browser view-source observation of public page HTML |
+| `screenshots/20-devtools-security-tab.png` | DevTools Security tab showing valid HTTPS |
+| `screenshots/21-certificate-viewer-uber-com.png` | Certificate viewer showing public certificate details |
 
 Public upload note: screenshots showing full address-bar query parameters, account name, cookies, tokens, storage values, or session-like identifiers must be redacted before GitHub, LinkedIn, or portfolio use.
 
@@ -53,10 +55,15 @@ Do not copy cookies, tokens, session IDs, or local storage values.
 
 ### Security Tab
 
-- HTTPS shown: not captured yet
-- Certificate valid: not captured yet
-- Mixed content warning: not captured yet
-- Notes: Capture the Security tab next.
+- HTTPS shown: yes
+- Certificate valid: yes
+- Mixed content warning: none observed in DevTools Security overview
+- Certificate common name observed: `*.uber.com`
+- Certificate organization observed: Uber Technologies, Inc.
+- Issuer observed: DigiCert Global G2 TLS RSA SHA256 2020 CA1
+- TLS details observed: TLS 1.3 with secure connection settings shown by Chrome
+- Resource loading observed: all resources served securely
+- Notes: Certificate viewer was opened for public certificate details only.
 
 ## Boundaries Followed
 
@@ -84,3 +91,7 @@ The public page source showed:
 - Public preload/cache calls for site behavior.
 
 These are observations only. No impact has been proven and no vulnerability should be claimed from this alone.
+
+## Current Security-Tab Notes
+
+The Chrome Security tab showed the page as secure with a valid, trusted certificate and resources served securely. This is a positive control observation, not a vulnerability.
