@@ -21,6 +21,9 @@ Date: 2026-07-01
 | `screenshots/19-view-source-public-page.png` | Browser view-source observation of public page HTML |
 | `screenshots/20-devtools-security-tab.png` | DevTools Security tab showing valid HTTPS |
 | `screenshots/21-certificate-viewer-uber-com.png` | Certificate viewer showing public certificate details |
+| `screenshots/22-devtools-accessibility-tree.png` | DevTools Accessibility tree observation |
+| `screenshots/23-devtools-properties-view.png` | DevTools Properties observation, needs redaction before public use |
+| `screenshots/24-devtools-event-listeners-view.png` | DevTools Event Listeners observation |
 
 Public upload note: screenshots showing full address-bar query parameters, account name, cookies, tokens, storage values, or session-like identifiers must be redacted before GitHub, LinkedIn, or portfolio use.
 
@@ -52,6 +55,14 @@ Do not copy cookies, tokens, session IDs, or local storage values.
 - Storage categories observed only:
 - Any privacy-sensitive data visible? If yes, stop and do not save it:
 - Notes:
+
+### Accessibility / Properties / Event Listeners
+
+- Accessibility tree observed: yes
+- Accessible labels observed: pickup/dropoff fields and `See prices` link/button text were visible in DevTools
+- Properties observed: DOM properties only; screenshot contains full page `baseURI` and must be redacted before public upload
+- Event listeners observed: common browser/framework event listener categories visible
+- Notes: No properties were modified, no listeners were triggered manually, and no requests were replayed.
 
 ### Security Tab
 
@@ -95,3 +106,7 @@ These are observations only. No impact has been proven and no vulnerability shou
 ## Current Security-Tab Notes
 
 The Chrome Security tab showed the page as secure with a valid, trusted certificate and resources served securely. This is a positive control observation, not a vulnerability.
+
+## Current Accessibility / DOM Notes
+
+The DevTools accessibility and DOM panels showed normal page structure for a public rider information flow. This is useful for learning how modern web applications expose UI structure, but it does not demonstrate security impact.

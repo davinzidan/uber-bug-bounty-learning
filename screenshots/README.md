@@ -23,6 +23,9 @@ For the first learning post, capture only safe screenshots:
 19. `19-view-source-public-page.png` - Public view-source observation.
 20. `20-devtools-security-tab.png` - DevTools Security tab showing HTTPS/certificate status.
 21. `21-certificate-viewer-uber-com.png` - Public certificate viewer details for `*.uber.com`.
+22. `22-devtools-accessibility-tree.png` - DevTools Accessibility tree observation.
+23. `23-devtools-properties-view.png` - DevTools Properties observation. Redact before public use.
+24. `24-devtools-event-listeners-view.png` - DevTools Event Listeners observation.
 
 Optional future screenshots:
 
