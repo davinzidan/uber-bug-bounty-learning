@@ -9,8 +9,18 @@ For the first learning post, capture only safe screenshots:
 5. `05-out-of-scope-examples.png` - Out-of-scope examples.
 6. `06-account-financial-fraud.png` - Fraud scope notes.
 7. `07-report-quality.png` - Report quality requirements.
-8. `08-in-scope-assets.png` - Still needed: HackerOne Scope tab, in-scope assets.
-9. `09-out-of-scope-assets.png` - Still needed: HackerOne Scope tab, out-of-scope assets if separate.
+8. `08-scope-uber-com-recon-data.png` - HackerOne Scope tab showing `uber.com` and official recon data.
+9. `09-scope-ubereats-uberinternal-and-exclusions.png` - Scope tab showing `*.ubereats.com`, `*.uberinternal.com`, and first exclusions.
+10. `10-scope-exclusions-merchants.png` - Scope tab showing excluded assets including `merchants.ubereats.com`.
+11. `11-scope-exclusions-fraud-assets.png` - Scope tab showing brand/assets exclusions and fraud report exclusion.
+12. `12-scope-exclusions-drive-central-beta.png` - Scope tab showing drive, central-beta, engineering, blog, and scaledsolutions exclusions.
+13. `13-scope-exclusions-transit-carshare.png` - Scope tab showing transit, scooter, and carshare exclusions.
+
+Optional future screenshots:
+
+- Lab-only PortSwigger or Juice Shop proof of practice.
+- A redacted mock report preview.
+- A target-decision checklist with no private data.
 
 Do not screenshot:
 

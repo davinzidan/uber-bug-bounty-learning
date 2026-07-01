@@ -8,6 +8,8 @@ Created a professional bug bounty learning workflow around Uber's public HackerO
 
 - Reviewed how to approach a real public bug bounty program safely.
 - Built a scope-first checklist for in-scope assets, out-of-scope assets, and prohibited testing.
+- Captured and documented eligible assets such as `uber.com`, `*.ubereats.com`, and official recon endpoints.
+- Identified excluded assets and workflows that must not be tested.
 - Prepared a report template for controlled, evidence-based vulnerability submissions.
 - Documented ethical restrictions: no scanning, no payment/coupon abuse, no real user data, and no out-of-scope testing.
 
@@ -21,4 +23,4 @@ Created a professional bug bounty learning workflow around Uber's public HackerO
 
 **Status**
 
-Scope review pending. No Uber assets scanned or tested.
+Scope reviewed and documented. No Uber assets scanned or tested.

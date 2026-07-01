@@ -48,13 +48,27 @@ Program page:
 ## Status
 
 - Program guidelines review started.
-- Scope asset table still pending.
+- Scope asset table captured and reviewed.
 - No testing performed.
 - No Uber assets scanned.
 
 ## Current Decision
 
-Do not test yet. The program guidelines and exclusions were reviewed, but the actual HackerOne `Scope` tab / asset table has not been captured. Testing can start only after a specific asset is confirmed in scope and the test type is allowed.
+Do not scan or actively probe Uber assets. The scope table was captured, and eligible assets were identified, but the safest beginner decision is to use this repository as a professional scope-review artifact and practice bug classes in labs first.
+
+Eligible assets captured from the scope page include:
+
+- `uber.com`
+- `*.ubereats.com`
+- `*.uberinternal.com`
+- Uber's official recon data endpoints
+
+Beginner decision:
+
+- Avoid `*.uberinternal.com`.
+- Avoid payments, fraud, promo, referral, ride, delivery, driver, merchant, wallet, and account-abuse workflows.
+- Avoid scanners such as Nmap, Nikto, nuclei, ffuf, dirsearch, and automated crawling against Uber.
+- Use normal browser review only if a future live test is attempted.
 
 ## Screenshots Captured
 
@@ -67,9 +81,14 @@ Do not test yet. The program guidelines and exclusions were reviewed, but the ac
 | `screenshots/05-out-of-scope-examples.png` | Out-of-scope examples |
 | `screenshots/06-account-financial-fraud.png` | Fraud scope notes |
 | `screenshots/07-report-quality.png` | Report quality expectations |
+| `screenshots/08-scope-uber-com-recon-data.png` | In-scope `uber.com` and official recon data endpoints |
+| `screenshots/09-scope-ubereats-uberinternal-and-exclusions.png` | In-scope `*.ubereats.com`, `*.uberinternal.com`, and first exclusions |
+| `screenshots/10-scope-exclusions-merchants.png` | Excluded assets including `merchants.ubereats.com` |
+| `screenshots/11-scope-exclusions-fraud-assets.png` | Excluded brand/assets/fraud categories |
+| `screenshots/12-scope-exclusions-drive-central-beta.png` | Excluded engineering, drive, beta, and scaledsolutions assets |
+| `screenshots/13-scope-exclusions-transit-carshare.png` | Excluded transit, scooter, and carshare assets |
 
 ## Missing Before Testing
 
-- Screenshot of the HackerOne `Scope` tab showing in-scope assets.
-- Screenshot of the HackerOne `Scope` tab showing out-of-scope assets, if separate.
 - A written target decision: exact asset, account type, and test type.
+- Lab practice evidence for the bug class before any live testing.

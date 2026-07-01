@@ -16,18 +16,47 @@ Captured screenshots:
 
 Still needed:
 
-- `screenshots/08-in-scope-assets.png` - Click the `Scope` tab on HackerOne and capture the in-scope asset table.
-- `screenshots/09-out-of-scope-assets.png` - Capture the out-of-scope asset table, if shown separately.
+- None for scope capture. The current scope screenshots have been added.
 
 ## Step 2 - Extract Scope
 
-Fill this table after reading the current HackerOne page.
-
 | Asset | Type | In Scope? | Testing Allowed? | Notes |
 | --- | --- | --- | --- | --- |
-| TBD | Web | No decision yet | No | Need exact asset from HackerOne Scope tab |
-| TBD | API | No decision yet | No | Need exact asset from HackerOne Scope tab |
-| TBD | Mobile | No decision yet | No | Need exact asset from HackerOne Scope tab |
+| `uber.com` | Domain | Yes, eligible | Passive review and very low-risk manual testing only | Listed as Critical. For a beginner, do not scan or automate. Confirm exact host and test type before touching anything. |
+| `*.ubereats.com` | Wildcard / subdomains | Yes, eligible except excluded subdomains | Passive review and very low-risk manual testing only | Includes all subdomains except those listed out of scope. Avoid orders, payments, coupons, referrals, merchant data, and real user data. |
+| `*.uberinternal.com` | Other / internal-looking wildcard | Yes, eligible | Do not test as a beginner | Although listed eligible, this is high-risk for accidental impact. Only consider with very clear program instructions and a mature test plan. |
+| Recon Data endpoints | Other | Yes, eligible | Read-only manual use only | Official endpoints: `ListDomains` and `ListIPs`. Returned information does not guarantee bounty eligibility. Do not scrape aggressively or use results as permission to scan. |
+
+Official recon endpoints noted by the program:
+
+- `https://appsec-analysis.uber.com/public/bugbounty/ListDomains`
+- `https://appsec-analysis.uber.com/public/bugbounty/ListIPs`
+
+Both support optional `offset` and `limit` parameters. Treat them as ownership/recon references only, not as permission to actively test every returned asset.
+
+## Explicitly Ineligible / Out of Scope Assets
+
+| Asset / Category | Notes |
+| --- | --- |
+| `uber.onelogin.com` | Ineligible |
+| `uber.com.cn` | Ineligible; Uber China-related assets belong to Didi Chuxing |
+| `scaledsolutions*.uber.com` | Ineligible |
+| `*scaledsolutions.uber.com` | Ineligible |
+| `people.uber.com` | Ineligible |
+| `newsroom.uber.com` | Ineligible |
+| `merchants.ubereats.com` | Ineligible for same-organization role issues; cross-tenant access may still be treated differently by the program |
+| `love.uber.com` | Ineligible |
+| `https://brand.uber.com` | Ineligible |
+| `https://assets.uber.com` | Ineligible |
+| Fraud reports | Ineligible, including free rides and payment evasion |
+| `et.uber.com` | Ineligible |
+| `eng.uber.com` | Ineligible |
+| `drive.uber.com` | Ineligible |
+| `central-beta.uber.com` | Ineligible |
+| `bizblog.uber.com` | Ineligible |
+| `*.ubertransit.io` | Ineligible |
+| `*.uberscoot.us` | Ineligible |
+| `*.ubercarshare.com` | Ineligible |
 
 ## Step 3 - Red Lines
 
@@ -73,3 +102,15 @@ Before testing, answer:
 - Is the expected impact low and controlled?
 
 If any answer is no, do not test.
+
+## Beginner Decision
+
+For this learning project, the correct current decision is:
+
+- Do not run scanners against Uber.
+- Do not test `*.uberinternal.com`.
+- Do not test payments, wallet, rides, delivery, driver, merchant, coupon, referral, or fraud-related workflows.
+- Use this repo first as a scope-review and responsible-research artifact.
+- Practice likely bug classes in labs before attempting a live report.
+
+If live testing is attempted later, start only with normal browser use on a clearly eligible public asset, using only accounts owned by the researcher, and stop immediately if sensitive data or unexpected impact appears.
