@@ -1,19 +1,22 @@
 # LinkedIn Post Draft
 
-I started a new bug bounty learning project focused on understanding how to approach a real public program safely.
+I completed a responsible bug bounty learning project focused on scope-first security research and safe browser-only observation.
 
-This time, the focus is not rushing into testing. I started with the professional workflow first:
+The goal was not to rush into exploitation. I practiced the workflow that should come before any real testing:
 
-- Reading the program scope carefully
-- Separating in-scope and out-of-scope assets
-- Understanding prohibited testing
-- Deciding what not to test as a beginner
-- Preparing a clean bug bounty report template
-- Avoiding unauthorized scanning or access to real user data
+- reading the public program scope carefully
+- separating eligible and ineligible assets
+- documenting prohibited testing rules
+- creating a target-decision note before touching the live site
+- using Chrome DevTools for observation only
+- stopping before payment, ride booking, promo/referral, or sensitive account workflows
+- writing a clean report with evidence and limitations
 
-For this project, I documented the scope and rules only. No live scanning or active testing was performed. The goal is to build the right habits before touching any live target: scope first, permission first, evidence-based reporting, and responsible disclosure.
+Result: no vulnerability was identified, and no report was submitted. This was a process and methodology project: no scanning, no fuzzing, no request modification, no form submission, and no private data collection.
 
-GitHub: add repository link after publishing
+Key lesson: responsible security research is not just about finding bugs. It is also about knowing when to stop, what not to test, and how to document work without creating risk.
+
+GitHub: https://github.com/davinzidan/uber-bug-bounty-learning
 Portfolio: https://davinzidan.github.io/cybersecurity-portfolio/
 
-#CyberSecurity #BugBounty #HackerOne #VAPT #EthicalHacking #ResponsibleDisclosure #WebSecurity
+#CyberSecurity #BugBounty #HackerOne #VAPT #EthicalHacking #ResponsibleDisclosure #WebSecurity #ApplicationSecurity

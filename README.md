@@ -38,23 +38,28 @@ Program page:
 
 ## Repository Contents
 
+- `REPORT.md` - GitHub-ready report summary for this learning project.
 - `scope-review.md` - Checklist for reading the HackerOne program scope.
 - `safe-testing-plan.md` - Beginner-safe workflow after scope is confirmed.
+- `target-decision-uber-rider-flow.md` - Target decision before live page observation.
+- `site-observation-log.md` - Browser-only observation notes.
 - `report-template.md` - Bug bounty report template.
 - `screenshots/README.md` - What screenshots to capture.
 - `portfolio/project-card.md` - Portfolio card draft.
 - `linkedin/linkedin-post.md` - LinkedIn learning post draft.
+- `assets/uber-bug-bounty-learning-cover.png` - Safe generated cover image for LinkedIn/portfolio use.
 
 ## Status
 
 - Program guidelines review started.
 - Scope asset table captured and reviewed.
-- No testing performed.
+- Browser-only observation completed.
 - No Uber assets scanned.
+- No vulnerability identified.
 
 ## Current Decision
 
-Do not scan or actively probe Uber assets. The scope table was captured, and eligible assets were identified, but the safest beginner decision is to use this repository as a professional scope-review artifact and practice bug classes in labs first.
+Do not scan or actively probe Uber assets. The scope table was captured, eligible assets were identified, and one public `uber.com` rider information flow was reviewed using browser-only observation.
 
 Eligible assets captured from the scope page include:
 
@@ -68,7 +73,19 @@ Beginner decision:
 - Avoid `*.uberinternal.com`.
 - Avoid payments, fraud, promo, referral, ride, delivery, driver, merchant, wallet, and account-abuse workflows.
 - Avoid scanners such as Nmap, Nikto, nuclei, ffuf, dirsearch, and automated crawling against Uber.
-- Use normal browser review only if a future live test is attempted.
+- No further live testing is recommended from this project.
+
+## Findings Summary
+
+No vulnerability was identified. The project documents scope review, safe target decision making, public page observation, and TLS/security verification.
+
+| ID | Finding | Severity | Status |
+| --- | --- | --- | --- |
+| OBS-001 | Scope and rules reviewed before observation | Informational | Documented |
+| OBS-002 | Public rider flow observed without form submission | Informational | Documented |
+| OBS-003 | Valid HTTPS/TLS certificate observed | Informational | Documented |
+
+Read the full report: [`REPORT.md`](REPORT.md)
 
 ## Screenshots Captured
 
@@ -88,7 +105,12 @@ Beginner decision:
 | `screenshots/12-scope-exclusions-drive-central-beta.png` | Excluded engineering, drive, beta, and scaledsolutions assets |
 | `screenshots/13-scope-exclusions-transit-carshare.png` | Excluded transit, scooter, and carshare assets |
 
+Additional observation screenshots are listed in `screenshots/README.md`. Screenshots containing account names or full URL query strings must be redacted before public posting.
+
 ## Missing Before Testing
 
-- A written target decision: exact asset, account type, and test type.
 - Lab practice evidence for the bug class before any live testing.
+
+## Disclaimer
+
+This project is an independent educational portfolio artifact. It is not affiliated with, endorsed by, or sponsored by Uber or HackerOne.
