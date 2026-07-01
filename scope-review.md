@@ -4,25 +4,20 @@ Program page: https://hackerone.com/uber
 
 ## Step 1 - Capture Program Basics
 
-Take screenshots of:
+Captured screenshots:
 
-1. Program name and policy header.
-2. Safe harbor / legal terms section.
-3. In-scope assets table.
-4. Out-of-scope assets table.
-5. Prohibited testing / rules of engagement.
-6. Rewards / severity table, if visible.
-7. Disclosure rules.
+- `screenshots/01-program-overview.png`
+- `screenshots/02-program-terms-ground-rules.png`
+- `screenshots/03-prohibited-testing.png`
+- `screenshots/04-eligibility-and-out-of-scope.png`
+- `screenshots/05-out-of-scope-examples.png`
+- `screenshots/06-account-financial-fraud.png`
+- `screenshots/07-report-quality.png`
 
-Save screenshots in `screenshots/` with these names:
+Still needed:
 
-- `01-program-overview.png`
-- `02-safe-harbor.png`
-- `03-in-scope-assets.png`
-- `04-out-of-scope-assets.png`
-- `05-prohibited-testing.png`
-- `06-rewards-severity.png`
-- `07-disclosure-rules.png`
+- `screenshots/08-in-scope-assets.png` - Click the `Scope` tab on HackerOne and capture the in-scope asset table.
+- `screenshots/09-out-of-scope-assets.png` - Capture the out-of-scope asset table, if shown separately.
 
 ## Step 2 - Extract Scope
 
@@ -30,9 +25,9 @@ Fill this table after reading the current HackerOne page.
 
 | Asset | Type | In Scope? | Testing Allowed? | Notes |
 | --- | --- | --- | --- | --- |
-| TBD | Web | TBD | TBD | Paste exact scope text before testing |
-| TBD | API | TBD | TBD | Paste exact scope text before testing |
-| TBD | Mobile | TBD | TBD | Paste exact scope text before testing |
+| TBD | Web | No decision yet | No | Need exact asset from HackerOne Scope tab |
+| TBD | API | No decision yet | No | Need exact asset from HackerOne Scope tab |
+| TBD | Mobile | No decision yet | No | Need exact asset from HackerOne Scope tab |
 
 ## Step 3 - Red Lines
 
@@ -46,6 +41,26 @@ Write down anything explicitly forbidden.
 | Physical attacks | Do not perform |
 | Testing third-party systems | Do not perform unless explicitly in scope |
 | Accessing other users' data | Do not perform |
+| Using or interacting with accounts you do not own | Do not perform |
+| Changing passwords on accounts you did not create | Stop and report immediately if encountered |
+| Public disclosure without Uber review and consent | Do not perform |
+| Invite/promo code enumeration | Out of scope |
+| Account existence enumeration | Out of scope |
+| Automated scanner-only reports | Out of scope without manual impact validation |
+| Stack traces, path disclosure, directory listings | Out of scope by themselves |
+| Open ports or banners without proof of impact | Out of scope |
+| Rate limit / DoS reports | Out of scope |
+
+## Current Notes From Program Text
+
+- Testing must use only accounts that are your own personal/test accounts.
+- Reports should clearly reference your `@wearehackerone.com` email address by default.
+- Stop testing if you are unsure whether your test case may cause destructive data or system damage.
+- If user information is encountered, stop at adequate proof of concept, report immediately, and do not save/copy/store/transfer/disclose the information.
+- Valid reports must show a reproducible security impact.
+- Uber evaluates impact based on user/company asset security impact, not just vulnerability class or domain.
+- Video PoCs are considered only with a completed report; standalone videos are closed.
+- Public disclosure requires explicit review and consent through HackerOne.
 
 ## Step 4 - Decision
 

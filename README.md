@@ -47,6 +47,29 @@ Program page:
 
 ## Status
 
-- Scope review pending.
+- Program guidelines review started.
+- Scope asset table still pending.
 - No testing performed.
 - No Uber assets scanned.
+
+## Current Decision
+
+Do not test yet. The program guidelines and exclusions were reviewed, but the actual HackerOne `Scope` tab / asset table has not been captured. Testing can start only after a specific asset is confirmed in scope and the test type is allowed.
+
+## Screenshots Captured
+
+| Screenshot | Purpose |
+| --- | --- |
+| `screenshots/01-program-overview.png` | Program highlights and rewards |
+| `screenshots/02-program-terms-ground-rules.png` | Overview and ground rules |
+| `screenshots/03-prohibited-testing.png` | Do-not-test rules |
+| `screenshots/04-eligibility-and-out-of-scope.png` | Eligibility and out-of-scope section start |
+| `screenshots/05-out-of-scope-examples.png` | Out-of-scope examples |
+| `screenshots/06-account-financial-fraud.png` | Fraud scope notes |
+| `screenshots/07-report-quality.png` | Report quality expectations |
+
+## Missing Before Testing
+
+- Screenshot of the HackerOne `Scope` tab showing in-scope assets.
+- Screenshot of the HackerOne `Scope` tab showing out-of-scope assets, if separate.
+- A written target decision: exact asset, account type, and test type.

@@ -20,6 +20,7 @@ Allowed learning tasks before active testing:
 - Study app flows manually as a normal user.
 - Map features without fuzzing or scanning.
 - Record only non-sensitive screenshots.
+- Capture the HackerOne Scope tab before deciding any target.
 
 Screenshot ideas:
 
@@ -56,5 +57,12 @@ For any valid issue, capture:
 - No nuclei templates.
 - No mass subdomain enumeration against Uber-owned production infrastructure.
 - No payment, coupon, wallet, or referral abuse.
+- No invite or promo code enumeration.
+- No account existence enumeration.
+- No brute forcing, credential guessing, credential stuffing, or use of leaked passwords.
 - No attempts to access driver, rider, merchant, or delivery partner data.
 - No testing outside the current HackerOne scope.
+
+## Next Safe Step
+
+Click the `Scope` tab on the Uber HackerOne page and screenshot the asset table. Until that exact scope is visible, the only approved activity is reading and note-taking.
