@@ -15,15 +15,23 @@ For the first learning post, capture only safe screenshots:
 11. `11-scope-exclusions-fraud-assets.png` - Scope tab showing brand/assets exclusions and fraud report exclusion.
 12. `12-scope-exclusions-drive-central-beta.png` - Scope tab showing drive, central-beta, engineering, blog, and scaledsolutions exclusions.
 13. `13-scope-exclusions-transit-carshare.png` - Scope tab showing transit, scooter, and carshare exclusions.
+14. `14-uber-rider-flow-public-page.png` - Public rider flow page with pickup/dropoff inputs.
+15. `15-uber-rider-flow-how-it-works.png` - Public informational rider flow page.
+16. `16-uber-rider-flow-observation.png` - Additional browser-only observation evidence.
+17. `17-devtools-elements-rider-flow.png` - DevTools Elements observation on rider flow page.
+18. `18-devtools-elements-how-it-works.png` - DevTools Elements observation on public informational section.
+19. `19-view-source-public-page.png` - Public view-source observation.
 
 Optional future screenshots:
 
 - Lab-only PortSwigger or Juice Shop proof of practice.
 - A redacted mock report preview.
 - A target-decision checklist with no private data.
+- DevTools Security tab showing HTTPS/certificate status.
 
 Do not screenshot:
 
 - Private HackerOne report details unless publicly disclosed.
 - Cookies, tokens, session IDs, email addresses, phone numbers, or private account data.
 - Live Uber API responses containing user or business data.
+- Full address-bar query strings or source snippets containing session-like values.
